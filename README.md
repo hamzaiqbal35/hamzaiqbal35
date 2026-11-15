@@ -200,7 +200,7 @@ A web-based system for managing customer complaints and service requests through
 
 I'm open to discussing software development, interesting technical projects, collaboration, and professional opportunities.
 
-- **Portfolio:** [hamzaiqbalprofile.netlify.app](https://hamzaiqbalprofile.netlify.app)
+- **Portfolio:** [Hamza Iqbal Portfolio](https://hamzaiqbalprofile.netlify.app)
 - **LinkedIn:** [Hamza Iqbal](https://www.linkedin.com/in/hamza-iqbal-9a6624267/)
 
 
