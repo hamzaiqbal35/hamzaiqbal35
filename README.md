@@ -157,7 +157,7 @@ An interactive space encyclopedia combining real-time 3D solar system simulation
 - Live research paper integration via arXiv and CrossRef.
 - Global search and celestial data visualization.
 
-[View Repository](YOUR_ATLAS_REPOSITORY_URL)
+[View Repository](https://github.com/hamzaiqbal35/Atlas.git)
 
 ---
 
