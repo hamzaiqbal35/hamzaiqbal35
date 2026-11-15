@@ -144,19 +144,20 @@ A full-stack social platform implementing core social networking functionality a
 
 ---
 
-### 5. Distribution Management System
+### 5. Atlas — Interactive 3D Space Encyclopedia
 
-**PHP · Laravel · MySQL · Blade**
+**Next.js 16 · React 19 · TypeScript · Three.js**
 
-A business management system for handling distribution operations, inventory, and sales workflows.
+An interactive space encyclopedia combining real-time 3D solar system simulations with a scientific knowledge base spanning 40 domains, from quantum physics to cosmology.
 
-- Inventory management
-- Sales and purchasing
-- Product management
-- Reporting
-- eCommerce integration
+- Interactive 3D planets, moons, and asteroid belt.
+- Cinematic orbital animations and camera navigation.
+- 40-domain scientific knowledge base.
+- Interactive periodic table and mathematical content.
+- Live research paper integration via arXiv and CrossRef.
+- Global search and celestial data visualization.
 
-[View Repository](https://github.com/hamzaiqbal35/Distribution-Management-System_Ecommerce-Website)
+[View Repository](YOUR_ATLAS_REPOSITORY_URL)
 
 ---
 
