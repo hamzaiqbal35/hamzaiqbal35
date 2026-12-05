@@ -8,7 +8,7 @@ My work spans React and Next.js applications, RESTful APIs, business management 
 
 **Core Stack:** TypeScript · JavaScript · React · Next.js · Node.js · Electron · Express · MongoDB · PHP · Laravel
 
-[Portfolio](https://hamzaiqbalprofile.netlify.app) · [LinkedIn](https://www.linkedin.com/in/hamza-iqbal-9a6624267/) 
+[Portfolio](https://hamzaiqbal-ten.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hamza-iqbal-9a6624267/) 
 
 ---
 
@@ -200,7 +200,7 @@ A web-based system for managing customer complaints and service requests through
 
 I'm open to discussing software development, interesting technical projects, collaboration, and professional opportunities.
 
-- **Portfolio:** [Hamza Iqbal Portfolio](https://hamzaiqbalprofile.netlify.app)
+- **Portfolio:** [Hamza Iqbal Portfolio](https://hamzaiqbal-ten.vercel.app/)
 - **LinkedIn:** [Hamza Iqbal](https://www.linkedin.com/in/hamza-iqbal-9a6624267/)
 
 
